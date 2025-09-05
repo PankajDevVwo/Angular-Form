@@ -68,7 +68,8 @@ interface Education {
 
       <main class="container mx-auto p-4 md:p-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
         <!-- Form Section -->
-        <fieldset [disabled]="isFormLocked()" class="form-container flex flex-col gap-6 border-0 p-0 m-0">
+        <form id="resume-form" class="form-container flex flex-col gap-6">
+          <fieldset [disabled]="isFormLocked()" class="border-0 p-0 m-0">
           
           <!-- Personal Information Card -->
           <div class="bg-white p-6 rounded-xl shadow-md transition-shadow hover:shadow-lg">
@@ -248,7 +249,8 @@ interface Education {
               <span>{{ isFormLocked() ? 'Unlock to Edit' : 'Submit & Lock' }}</span>
             </button>
           </div>
-        </fieldset>
+          </fieldset>
+        </form>
 
         <!-- Resume Preview Section -->
         <div id="resume-preview" class="resume-container bg-white p-8 md:p-10 rounded-xl shadow-lg lg:sticky top-24 self-start">
