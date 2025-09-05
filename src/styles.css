@@ -1,0 +1,46 @@
+/* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+/* Custom Material theme adjustments */
+.mat-mdc-form-field {
+  width: 100%;
+}
+
+/* Print styles */
+@media print {
+  body * { 
+    visibility: hidden; 
+  }
+  
+  #resume-preview, #resume-preview * { 
+    visibility: visible; 
+  }
+  
+  #resume-preview {
+    position: absolute; 
+    left: 0; 
+    top: 0; 
+    width: 100%;
+    margin: 0; 
+    padding: 0; 
+    box-shadow: none; 
+    border-radius: 0; 
+    font-size: 10pt;
+  }
+  
+  .form-container, 
+  header, 
+  fieldset { 
+    display: none; 
+  }
+  
+  h1, h2, h3 { 
+    page-break-after: avoid; 
+  }
+  
+  div { 
+    page-break-inside: avoid; 
+  }
+} 
